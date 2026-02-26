@@ -1,3 +1,43 @@
+# Buggy Calculator
+
+A simple Python calculator script that demonstrates basic arithmetic operations. Note that this script is intentionally designed with bugs for educational purposes.
+
+## Functions
+
+The `calculator.py` script provides the following functions:
+
+### `add(a, b)`
+Returns the sum of `a` and `b`.
+
+### `subtract(a, b)`
+Returns the result of subtracting `b` from `a`.
+
+### `multiply(a, b)`
+Returns the product of `a` and `b`.
+
+### `divide(a, b)`
+Returns the result of dividing `a` by `b`.
+
+### `power(a, b)`
+Returns `a` raised to the power of `b`.
+
+## Usage
+
+You can run the script directly using Python:
+
+
+bash
+python calculator.py
+
+
+
+## Known Issues
+
+This script contains several intentional bugs and errors, including:
+- Syntax errors (e.g., missing colons, missing parentheses).
+- Logical errors (e.g., calling the wrong function for multiplication).
+- Runtime errors (e.g., unhandled division by zero, undefined variables).
+- Documentation/Output mismatches (e.g., power function arguments).
 # AbakiPlayground
 
 A simple Python playground with intentional coding errors for practice debugging and fixing bugs.
